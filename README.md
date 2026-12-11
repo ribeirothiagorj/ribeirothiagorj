@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Gestor+de+TI+%7C+Dev+Full-Stack+%7C+Cientista+de+Dados;15%2B+anos+unindo+tecnologia+e+neg%C3%B3cios;SaaS%2C+BI+e+automa%C3%A7%C3%A3o+em+produ%C3%A7%C3%A3o;Fundador+da+InovarTI" alt="Typing SVG" />
 
 <a href="https://www.linkedin.com/in/ribeirothiagorj/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://wa.me/5522999257558?text=Ol%C3%A1%20Thiago%2C%20vi%20seu%20perfil%20no%20GitHub%20e%20gostaria%20de%20conversar!"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 <a href="https://barberos.net.br/"><img src="https://img.shields.io/badge/BarberOS-SaaS_em_produ%C3%A7%C3%A3o-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="BarberOS" /></a>
 <img src="https://img.shields.io/badge/Brasil-Remoto-009c3b?style=for-the-badge" alt="Brasil · Remoto" />
 
@@ -104,6 +105,7 @@ Sou **Gestor de TI, Desenvolvedor Full-Stack e Cientista de Dados**, com mais de
 **"Tecnologia só faz sentido quando gera resultado para o negócio."**
 
 <a href="https://www.linkedin.com/in/ribeirothiagorj/"><img src="https://img.shields.io/badge/Vamos_conversar-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://wa.me/5522999257558?text=Ol%C3%A1%20Thiago%2C%20vi%20seu%20perfil%20no%20GitHub%20e%20gostaria%20de%20conversar!"><img src="https://img.shields.io/badge/Vamos_conversar-WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 
 ![Visualizações do perfil](https://komarev.com/ghpvc/?username=ribeirothiagorj&color=00BFFF&style=flat-square&label=Visualiza%C3%A7%C3%B5es+do+perfil)
 
