@@ -1,16 +1,12 @@
-# 👨‍💻 @ribeirothiagorj
-
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+seja+bem-vindo+ao+meu+perfil!;Desenvolvimento+%7C+Tecnologia+%7C+Inova%C3%A7%C3%A3o;Transformando+ideias+em+solu%C3%A7%C3%B5es." alt="Typing SVG" />
+# Olá, eu sou o Thiago Ribeiro 👋
 
-  <p align="center">
-  <a href="https://github.com/ribeirothiagorj">
-    <strong>🌐 GITHUB: @ribeirothiagorj</strong>
-  </a>
-  &nbsp; • &nbsp;
-  <strong>🚀 Desenvolvendo projetos</strong>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Gestor+de+TI+%7C+Dev+Full-Stack+%7C+Cientista+de+Dados;15%2B+anos+unindo+tecnologia+e+neg%C3%B3cios;SaaS%2C+BI+e+automa%C3%A7%C3%A3o+em+produ%C3%A7%C3%A3o;Fundador+da+InovarTI" alt="Typing SVG" />
+
+<a href="https://www.linkedin.com/in/ribeirothiagorj/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://barberos.net.br/"><img src="https://img.shields.io/badge/BarberOS-SaaS_em_produ%C3%A7%C3%A3o-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="BarberOS" /></a>
+<img src="https://img.shields.io/badge/Brasil-Remoto-009c3b?style=for-the-badge" alt="Brasil · Remoto" />
 
 </div>
 
@@ -18,104 +14,97 @@
 
 ## 🚀 Sobre mim
 
-Olá! Seja bem-vindo ao meu espaço no GitHub!
+Sou **Gestor de TI, Desenvolvedor Full-Stack e Cientista de Dados**, com mais de **15 anos** levando tecnologia para dentro da operação das empresas. Comecei em 2010 com infraestrutura, redes e suporte, passei pela implantação de **ERP e PDV no varejo**, pelo treinamento de equipes e pela **gestão de TI**. Hoje construo software sob medida, plataformas SaaS e soluções de dados.
 
-Este perfil reúne meus projetos, experimentos, estudos e soluções desenvolvidas na área de tecnologia.
-
-Estou sempre buscando explorar novas ferramentas, aprimorar conhecimentos e transformar ideias em projetos reais.
-
-- 💻 Tecnologia e desenvolvimento de software
-- 🚀 Criação e evolução de projetos digitais
-- 🧠 Aprendizado contínuo e inovação
-- ⚙️ Automação e soluções inteligentes
+- 🏢 Fundador da **InovarTI: Inovação e Tecnologia** (consultoria, desenvolvimento e BI)
+- 🔭 Construindo o **[BarberOS](https://barberos.net.br/)**, SaaS de gestão para barbearias
+- 🌱 Desenvolvendo o **PipeFlow CRM**, um CRM SaaS para pequenas empresas e times de vendas
+- 📊 Criando dashboards executivos em **Power BI** e pipelines de dados em **Python**
+- 💬 Pode me chamar para falar de **gestão de TI, SaaS, BI e automação de processos**
 
 ---
 
-## 📊 GitHub Statistics
+## 🛠️ Stack
+
+**Front-end e back-end**
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+</p>
+
+**Banco de dados, cloud e DevOps**
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
+
+**Dados, BI e machine learning**
+
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/Julia-9558B2?style=flat-square&logo=julia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
+</p>
+
+---
+
+## 📂 Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| ✂️ **[BarberOS](https://barberos.net.br/)** | SaaS multi-tenant para barbearias: agendamento em tempo real, financeiro com DRE e rateio de comissões, fidelização de clientes | React · TypeScript · Tailwind · Supabase · Vercel |
+| 📈 **PipeFlow CRM** *(em desenvolvimento)* | CRM SaaS com leads, pipeline Kanban, dashboard e workspaces colaborativos | Next.js 16 · React 19 · Supabase · Stripe |
+| 📊 **BI para distribuição e varejo** | Sincronização de ERP legado com Supabase e dashboards de margem, estoque e ticket médio | Power BI · Python · PostgreSQL · Node.js |
+| ₿ **[Bitcoin Dashboard](https://github.com/ribeirothiagorj/bitcoin-dashboard)** | Preço e histórico do Bitcoin em USD/BRL, com gráficos, período personalizado e exportação CSV | HTML · CSS · JavaScript · Chart.js |
+
+---
+
+## 🎓 Formação
+
+- **Gestão Comercial**: Universidade Cândido Mendes
+- **Ciência de Dados**: Data Science Academy
+- **Desenvolvimento Full-Stack**: especialização profissional
+- Certificações DSA: *Power BI para Data Science 2.0*, *Linux, Docker e Kubernetes*, *Web Scraping e Análise de Dados*, *Machine Learning com JavaScript e Go*, *Data Science com Julia*, entre outras
+
+---
+
+## 📊 Estatísticas
 
 <div align="center">
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ribeirothiagorj&show_icons=true&theme=tokyonight&include_all_commits=true&hide_border=true&locale=pt-br" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=ribeirothiagorj&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&locale=pt-br" />
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ribeirothiagorj&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=pt-br" />
 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ribeirothiagorj&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img src="https://streak-stats.demolab.com?user=ribeirothiagorj&theme=tokyonight&hide_border=true&locale=pt_BR" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ribeirothiagorj&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
 ---
 
-## 🔥 GitHub Streak
-
 <div align="center">
 
-  <img src="https://streak-stats.demolab.com?user=ribeirothiagorj&theme=tokyonight&hide_border=true&locale=pt_BR" />
+**"Tecnologia só faz sentido quando gera resultado para o negócio."**
+
+<a href="https://www.linkedin.com/in/ribeirothiagorj/"><img src="https://img.shields.io/badge/Vamos_conversar-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+![Visualizações do perfil](https://komarev.com/ghpvc/?username=ribeirothiagorj&color=00BFFF&style=flat-square&label=Visualiza%C3%A7%C3%B5es+do+perfil)
 
 </div>
-
----
-
-## 📈 Gráfico de contribuições
-
-<div align="center">
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ribeirothiagorj&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-
-</div>
-
----
-
-<div align="center">
-
-  <h3>Minhas conquistas e reconhecimentos</h3>
-
-  Confira minhas atividades, projetos e contribuições
-  diretamente no GitHub.
-
-  <br/>
-
-  <a href="https://github.com/ribeirothiagorj">
-    🚀 ACESSAR MEU PERFIL NO GITHUB
-  </a>
-
-  <br/><br/>
-
-  ⭐ Cada contribuição representa uma nova evolução!
-
-</div>
-
----
-
-## 🌐 Vamos nos conectar?
-
-<div align="center">
-
-  <a href="https://github.com/ribeirothiagorj">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
-</div>
-
----
-
-<div align="center">
-
-  **"Grandes ideias se tornam realidade quando conhecimento e execução caminham juntos."**
-
-  ![Profile Views](https://komarev.com/ghpvc/?username=ribeirothiagorj&color=00BFFF&style=flat-square&label=Visualizações+do+perfil)
-
-  ⭐ Obrigado pela visita!
-
-</div>
-<!--
-**ribeirothiagorj/ribeirothiagorj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
